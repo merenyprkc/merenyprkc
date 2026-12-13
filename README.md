@@ -1,4 +1,4 @@
-![Character Card](jrpg-character-menu.svg)
+![Readme](eren-readme.svg)
 
 ---
 
