@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="Muhammed Eren Yaprakcı - Software Engineering Student" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Muhammed Eren Yaprakcı - Software Engineering Student</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17110d"/>
+      <stop offset="1" stop-color="#2a1b13"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f4c15d" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f4c15d" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Kilim / meander tarzı geometrik şerit -->
+    <pattern id="kilim" x="0" y="0" width="24" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L6 1 L12 7 L6 13 Z" fill="none" stroke="#b8862f" stroke-width="1.4"/>
+      <path d="M12 7 L18 1 L24 7 L18 13 Z" fill="none" stroke="#8c3b2a" stroke-width="1.4"/>
+      <circle cx="6" cy="7" r="1.3" fill="#b8862f"/>
+      <circle cx="18" cy="7" r="1.3" fill="#8c3b2a"/>
+    </pattern>
+    <clipPath id="typeClip">
+      <rect x="40" y="200" width="640" height="30">
+        <animate attributeName="width" values="2;11;20;29;38;47;56;65;74;83;92;101;110;119;128;137;146;155;164;173;182;191;200;209;218;227;236;245;254;263;272;281;290;299;308;317;326;335;344;353;362;371;380;389;398;407;416;425;434;443;452;461;470" keyTimes="0;0.0192;0.0385;0.0577;0.0769;0.0962;0.1154;0.1346;0.1538;0.1731;0.1923;0.2115;0.2308;0.2500;0.2692;0.2885;0.3077;0.3269;0.3462;0.3654;0.3846;0.4038;0.4231;0.4423;0.4615;0.4808;0.5000;0.5192;0.5385;0.5577;0.5769;0.5962;0.6154;0.6346;0.6538;0.6731;0.6923;0.7115;0.7308;0.7500;0.7692;0.7885;0.8077;0.8269;0.8462;0.8654;0.8846;0.9038;0.9231;0.9423;0.9615;0.9808;1.0000" calcMode="discrete" dur="3.2s" begin="0s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .title { font-size: 38px; font-weight: 700; fill: #f3e3c3; letter-spacing: 1px; }
+    .sub { font-size: 18px; fill: #e0b563; }
+    .loc { font-size: 14px; fill: #b9a283; }
+    .sec { font-size: 13px; fill: #e0b563; letter-spacing: 4px; font-weight: 700; }
+    .chip { fill: #241810; stroke: #8c6a2f; stroke-width: 1; }
+    .chipt { font-size: 13px; fill: #f3e3c3; }
+    .card { fill: #20150e; stroke: #5a4025; stroke-width: 1; }
+    .pname { font-size: 16px; font-weight: 700; fill: #f3e3c3; }
+    .pdesc { font-size: 12px; fill: #b9a283; }
+    .ptag { font-size: 11px; fill: #e0b563; letter-spacing: 1px; }
+    .spin { transform-origin: 120px 118px; animation: spin 40s linear infinite; }
+    .spin2 { transform-origin: 120px 118px; animation: spin 60s linear infinite reverse; }
+    .pulse { animation: pulse 4s ease-in-out infinite; transform-origin: 120px 118px; }
+    .cur { animation: blink 0.9s steps(1) infinite; }
+    .fade1 { animation: up 0.8s ease-out 0.2s both; }
+    .fade2 { animation: up 0.8s ease-out 3.4s both; }
+    .fade3 { animation: up 0.8s ease-out 3.9s both; }
+    .c1 { animation: up 0.7s ease-out 4.4s both; }
+    .c2 { animation: up 0.7s ease-out 4.6s both; }
+    .c3 { animation: up 0.7s ease-out 4.8s both; }
+    .c4 { animation: up 0.7s ease-out 5.0s both; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+
+  <!-- Zemin -->
+  <rect width="900" height="560" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="558" rx="17" fill="none" stroke="#5a4025" stroke-width="2"/>
+
+  <!-- Üst ve alt kilim şeritleri -->
+  <rect x="20" y="14" width="860" height="14" fill="url(#kilim)"/>
+  <rect x="20" y="532" width="860" height="14" fill="url(#kilim)"/>
+
+  <!-- Güneş / Hayat Ağacı amblemi -->
+  <g transform="translate(0,0)">
+    <circle class="pulse" cx="120" cy="118" r="85" fill="url(#sun)"/>
+    <g class="spin">
+      <circle cx="120" cy="118" r="62" fill="none" stroke="#b8862f" stroke-width="1.5" stroke-dasharray="3 7"/>
+      <g stroke="#e0b563" stroke-width="2" stroke-linecap="round">
+        <line x1="120" y1="40" x2="120" y2="52"/><line x1="120" y1="184" x2="120" y2="196"/>
+        <line x1="42" y1="118" x2="54" y2="118"/><line x1="186" y1="118" x2="198" y2="118"/>
+        <line x1="65" y1="63" x2="73" y2="71"/><line x1="167" y1="165" x2="175" y2="173"/>
+        <line x1="175" y1="63" x2="167" y2="71"/><line x1="73" y1="165" x2="65" y2="173"/>
+      </g>
+    </g>
+    <g class="spin2">
+      <path d="M120 66 L146 118 L120 170 L94 118 Z" fill="none" stroke="#8c3b2a" stroke-width="1.6"/>
+    </g>
+    <!-- Hayat Ağacı gövdesi ve dalları -->
+    <g stroke="#f3e3c3" stroke-width="2.2" stroke-linecap="round" fill="none">
+      <line x1="120" y1="148" x2="120" y2="92"/>
+      <path d="M120 128 L104 114 M120 128 L136 114"/>
+      <path d="M120 108 L108 94 M120 108 L132 94"/>
+      <path d="M120 92 L120 80"/>
+    </g>
+    <circle cx="120" cy="76" r="4" fill="#e0b563"/>
+    <circle cx="104" cy="112" r="2.6" fill="#e0b563"/>
+    <circle cx="136" cy="112" r="2.6" fill="#e0b563"/>
+    <circle cx="108" cy="92" r="2.6" fill="#e0b563"/>
+    <circle cx="132" cy="92" r="2.6" fill="#e0b563"/>
+    <path d="M104 150 Q120 158 136 150" stroke="#b8862f" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Başlık -->
+  <g class="fade1">
+    <text class="title" x="230" y="100">Muhammed Eren Yaprakcı</text>
+    <text class="sub" x="232" y="128">Software Engineering Student</text>
+    <text class="loc" x="232" y="152">Fırat University · Konya</text>
+  </g>
+
+  <!-- Daktilo satırı -->
+  <g clip-path="url(#typeClip)">
+    <text class="mono" x="40" y="222" font-size="15" fill="#d9c7a3">&gt; Everything for Turks, tailored to Turks, by Turks.</text>
+  </g>
+  <rect class="cur" x="508" y="209" width="8" height="15" fill="#e0b563">
+    <animate attributeName="x" values="40;49;58;67;76;85;94;103;112;121;130;139;148;157;166;175;184;193;202;211;220;229;238;247;256;265;274;283;292;301;310;319;328;337;346;355;364;373;382;391;400;409;418;427;436;445;454;463;472;481;490;499;508" keyTimes="0;0.0192;0.0385;0.0577;0.0769;0.0962;0.1154;0.1346;0.1538;0.1731;0.1923;0.2115;0.2308;0.2500;0.2692;0.2885;0.3077;0.3269;0.3462;0.3654;0.3846;0.4038;0.4231;0.4423;0.4615;0.4808;0.5000;0.5192;0.5385;0.5577;0.5769;0.5962;0.6154;0.6346;0.6538;0.6731;0.6923;0.7115;0.7308;0.7500;0.7692;0.7885;0.8077;0.8269;0.8462;0.8654;0.8846;0.9038;0.9231;0.9423;0.9615;0.9808;1.0000" calcMode="discrete" dur="3.2s" begin="0s" fill="freeze"/>
+  </rect>
+
+  <!-- Ayırıcı -->
+  <g class="fade2">
+    <line x1="40" y1="252" x2="860" y2="252" stroke="#5a4025" stroke-width="1"/>
+    <path d="M450 246 L456 252 L450 258 L444 252 Z" fill="#b8862f"/>
+  </g>
+
+  <!-- Teknolojiler -->
+  <g class="fade2">
+    <text class="sec" x="40" y="284">TECHNOLOGIES</text>
+  </g>
+  <g class="fade3 mono">
+    <rect class="chip" x="40" y="298" width="48" height="30" rx="15"/><text class="chipt mono" x="64" y="318" text-anchor="middle">C#</text>
+    <rect class="chip" x="98" y="298" width="64" height="30" rx="15"/><text class="chipt mono" x="130" y="318" text-anchor="middle">Unity</text>
+    <rect class="chip" x="172" y="298" width="56" height="30" rx="15"/><text class="chipt mono" x="200" y="318" text-anchor="middle">Java</text>
+    <rect class="chip" x="238" y="298" width="56" height="30" rx="15"/><text class="chipt mono" x="266" y="318" text-anchor="middle">Luau</text>
+    <rect class="chip" x="304" y="298" width="128" height="30" rx="15"/><text class="chipt mono" x="368" y="318" text-anchor="middle">Roblox Studio</text>
+    <rect class="chip" x="442" y="298" width="136" height="30" rx="15"/><text class="chipt mono" x="510" y="318" text-anchor="middle">Full-Stack Web</text>
+  </g>
+
+  <!-- Aktif proje -->
+  <g class="fade3">
+    <text class="sec" x="40" y="366">ACTIVE PROJECT</text>
+  </g>
+  <g class="c1">
+    <a href="https://github.com/merenyprkc/Dumen" target="_blank">
+      <rect class="card" x="40" y="380" width="820" height="130" rx="10"/>
+      <rect x="40" y="380" width="6" height="130" rx="3" fill="#607456"/>
+      <text class="pname" x="68" y="414" style="font-size:22px">Dümen</text>
+      <text class="ptag mono" x="68" y="436">C# · .NET 10 · WINFORMS · DEVEXPRESS</text>
+      <text class="pdesc" x="68" y="464" style="font-size:14px">Desktop project management app with portfolio, project, task and time tracking.</text>
+      <text class="pdesc" x="68" y="486" style="font-size:14px">Role-based permissions, audit log and a local AI assistant running on Ollama.</text>
+      <rect x="690" y="436" width="140" height="36" rx="18" fill="#607456" stroke="#e0b563" stroke-width="1"/>
+      <text class="mono" x="760" y="459" text-anchor="middle" font-size="13" fill="#f3e3c3">Open project →</text>
+    </a>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2YWQ4YjAzMC0yZjZmLTQwMWUtYWU1MC1kODc2ZGM1N2I3NWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMGLjFnNaPbNh5EHMIbSLuMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkN2ZiNmJhOS1mMDdhLTRmMWMtYWM1Yi1kNGMxOWRkMWUyMTVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKyk/Us7a/TOS1V8Nd1inwAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg288mkXHRpeTNFHLFbE7UJV6Zrj2EqvJfSYoiWeSX+R2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGMvxoPq6DyOabNYw/KzsRcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIC6fNf7AmBJU38FgltrPdoJVSGvzg91JDVVV3LDvEMtzZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSO2Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZhZDhiMDMwLTJmNmYtNDAxZS1hZTUwLWQ4NzZkYzU3Yjc1ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY2MTc3NjQwLTk1OGEtNDZjNC05YjRlLWFiOWVkYjk3N2JiMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDbzyaRcdGl5M0UcsVsTtQlXpmuPYSq8l9JiiJZ5Jf5HaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7+qG2917QtPEtIRJ0EMzHo/Iv/b1/10/Rp9B1VKK/cKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggm+3XdvP2VonRO0VXgbqo+pwjbx+HtdxneZkG09P4e/l0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOT0FMOvoRmJTQWfqrf2AK8J/IxhOQzILzDV2Wi1Mr3liMiDNWH/+JXNILbDgm6yWhgue+BaPxZFE32iTz1R5QA=</c2pa:manifest></metadata></svg>
